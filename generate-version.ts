@@ -21,7 +21,7 @@ run(`git checkout -b ${branch}`, {});
 rimraf.sync(projectName);
 runAndCommit(`npm install --save-dev @angular/cli@${version}`, {});
 runAndCommit(
-  `npx ng new ${projectName} --create-application=${!flags.has(
+  `npx ng new ${projectName} --ai-config=agents --create-application=${!flags.has(
     "-noApp"
   )} ${commonAppArgs}`,
   {}
