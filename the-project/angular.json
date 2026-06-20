@@ -6,5 +6,10 @@
     "schematicCollections": ["angular-eslint"]
   },
   "newProjectRoot": "projects",
+  "schematics": {
+    "angular-eslint:application": {
+      "setParserOptionsProject": true
+    }
+  },
   "projects": {}
 }
