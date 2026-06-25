@@ -68,6 +68,10 @@ if (flags.has("-fire")) {
   );
   console.log("cd the-project");
   console.log("firebase init hosting");
+  console.log("  # public directory: dist/the-project/browser");
+  console.log("  # rewrite URLs: y");
+  console.log("  # automatic builds:", flags.has("-ghActions") ? "y" : "n");
+  console.log("  # agent skills: n");
   console.log("git add .");
   console.log("cd ..");
   console.log(`git commit -m "firebase init hosting"`);
